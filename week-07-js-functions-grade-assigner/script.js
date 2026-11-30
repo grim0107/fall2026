@@ -35,7 +35,7 @@ function assignedScore(score) {
     }
 }
 
-// alert(assignedScore(92));
+alert(assignedScore(92));
 
 // alert(assignedScore(105))
 
@@ -47,11 +47,13 @@ function assignedScore(score) {
 
 // alert(assignedScore(65))
 
-alert(assignedScore(50))
+// alert(assignedScore(50))
 
 
 /*
 Testing
+
+//
 
 Test Case 1
 input:
@@ -60,12 +62,16 @@ alert(assignedScore(92));
 output:
 Grade: A
 
+//
+
 Test Case 2
 input:
 alert(assignedScore(105))
 
 output:
 Please enter a score between 0 and 100.
+
+//
 
 Test Case 3
 input:
@@ -74,12 +80,16 @@ alert(assignedScore(95))
 output:
 Grade: A
 
+//
+
 Test Case 4
 input:
 alert(assignedScore(85))
 
 output:
 Grade: B
+
+//
 
 Test Case 5
 input:
@@ -88,6 +98,8 @@ alert(assignedScore(75))
 output:
 Grade: C
 
+//
+
 Test Case 6
 input:
 alert(assignedScore(65))
@@ -95,12 +107,15 @@ alert(assignedScore(65))
 output:
 Grade: D
 
+//
+
 Test Case 7
 input:
 alert(assignedScore(50))
 
-
 output:
+Grade: F
 
+//
 
 */
