@@ -22,3 +22,19 @@ console.log("Store Inventory: ");
 for (let i = 0; i < inventory.length; i++) {
     console.log(inventory[i]);
 }
+
+/* 
+Test Output:
+
+
+6 Items in Store
+Store Inventory: 
+Milk
+Bread
+Eggs
+Rice
+Apples
+Butter
+
+
+*/
