@@ -1,0 +1,68 @@
+<!-- html -->
+<!-- IT 102 Document Object Model Assignment -->
+<!-- Matt Grimm -->
+<!-- -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- head element / info for machine processing -->
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- body element / content of the HTML document -->
+<body>
+
+    <!-- heading titled Student Information -->
+    <h1>Student Information</h1>
+    
+    <!-- textbox for the student's first name -->
+    <div id="firstNameBox" class="inputForm">
+      <label for="firstName_Input">First Name:</label>
+      <input type="text" id="firstName_Input" name="firstName">
+    </div>
+
+    <!-- textbox for the student's last name -->  
+    <div id="lastNameBox" class="inputForm"> 
+      <label for="lastName_Input">Last Name:</label>
+      <input type="text" id="lastName_Input" name="lastName">
+    </div>
+ 
+    <!-- textbox for the student's favorite programming language -->
+    <div id="favBox" class="inputForm">
+      <label for="favoriteLanguage_Input">Favorite Programming Language:</label>
+      <input type="text" id="favoriteLanguage_Input" name="favoriteLanguage">
+    </div>
+  
+    <!-- SUBMIT BUTTON -->
+    <div id="submitButton_Form" class="buttonForm">
+    <button type="button" id="submitButton">Submit</button>
+    </div>
+  
+    <!-- output section -->
+    <div id="outputSection_Form" class="outputForm">
+    <section id="outputSection">
+      <p id="firstNameOutput">
+      </p>
+
+      <p id="lastNameOutput">
+      </p>
+      
+      <p id="favoriteLanguageOutput">
+      </p>
+
+    </section>
+    </div>
+
+    <!-- connect to javascript file -->
+    <script src="script.js"></script>
+
+<!-- close body  -->
+</body>
+
+<!-- close html  -->
+</html>

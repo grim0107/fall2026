@@ -1,0 +1,87 @@
+/*
+<!-- css -->
+<!-- IT 102 Document Object Model Assignment -->
+<!-- Matt Grimm -->
+<!-- add some style -->
+*/
+
+/* background and text */
+body {
+    background-color: #00A3E0;
+    color: black;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* heading with emerald green accent and red border */
+h1 {
+    color: black;
+    background-color: #50C878; /* Emerald green accent */
+    border: 2px solid #EF3340;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+/* input - inputForm class */
+.inputForm {
+    background-color: #ffffff;
+    border: 2px solid #EF3340;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+}
+
+/* label */
+label {
+    color: black;
+    font-weight: bold;
+    display: inline-block;
+    min-width: 215px;
+}
+
+/* input */
+input[type="text"] {
+    color: black;
+    background-color: #f9fafb;
+    border: 2px solid #EF3340;
+    border-radius: 4px;
+    padding: 6px 8px;
+}
+
+/* Input style focus highlight when typing in a field */
+input[type="text"]:focus {
+    outline: none;
+    background-color: #FFD700; 
+    color: black;
+}
+
+/* submit button style gold fill, black text, and red border */
+#submitButton {
+    background-color: #FFD700;
+    color: black;
+    border: 2px solid #EF3340;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* submit button hover */
+#submitButton:hover {
+    background-color: #50C878;
+    color: black;
+}
+
+/* output section */
+#outputSection {
+    background-color: #ffffff;
+    border: 2px solid #EF3340;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-top: 18px;
+}
+/* paragraph elements inside output section */
+#outputSection p {
+    color: black;
+    margin: 6px 0;
+}
